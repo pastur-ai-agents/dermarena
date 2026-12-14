@@ -62,13 +62,14 @@ table.chips{border-collapse:separate;border-spacing:10px 0;margin-inline:-10px;m
 .chips tr.tier th{padding:22px 0 6px;text-align:left;font-weight:400}
 .chips tbody tr.tier:first-child th{padding-top:4px}
 .chips tr.tier small{font-size:12.5px;color:var(--soft);margin-left:10px}
-.chips td{padding:6px 0;cursor:default;transition:opacity .2s}
+.chips td{padding:6px 0;cursor:default}
+.chip{transition:opacity .2s}
 .chip{display:block;height:32px;background:var(--c)}
 .chips td .v{display:block;font-size:12px;color:var(--ink2);margin-top:3px}
 .chips td:focus{outline:none}
 .chips td:focus-visible .chip{outline:2px solid var(--blue);outline-offset:2px}
-table.chips.hl td{opacity:.4}
-table.chips.hl td.on-r,table.chips.hl td.on-c{opacity:1}
+table.chips.hl td .chip{opacity:.35}
+table.chips.hl td.on-r .chip,table.chips.hl td.on-c .chip{opacity:1}
 table.chips.hl td.on-r.on-c .chip{outline:2px solid var(--ink);outline-offset:2px}
 @media (prefers-reduced-motion:no-preference){
  .chip{animation:settle .9s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i) * 45ms + 150ms)}
